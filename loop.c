@@ -1,9 +1,11 @@
 #include<stdio.h>
 int main(){
 
-    int i =0;
-    for( int i=0; i <= 10; i++)
- printf("\n%d",i);
+    int n;
+    printf("\ntable :",n);
+    scanf("\n%d",&n);
+for( int i=0; i <= 10; i++){
+ printf("%d*%d=%d\n", n ,i ,n*i  );}
  return 0;
- 
+
 }
